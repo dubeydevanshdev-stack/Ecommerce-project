@@ -31,6 +31,9 @@ app.use(express.json());
 // Serve images from the images folder
 app.use('/images', express.static(path.join(__dirname, 'images')));
 
+// Health check for uptime pings
+app.get('/health', (req, res) => res.send('ok'));
+
 // Use routes
 app.use('/api/products', productRoutes);
 app.use('/api/delivery-options', deliveryOptionRoutes);
