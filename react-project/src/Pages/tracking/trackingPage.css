@@ -1,3 +1,4 @@
+/*
 .tracking-page {
   max-width: 850px;
   margin-top: 90px;
@@ -5,10 +6,10 @@
   padding-left: 30px;
   padding-right: 30px;
 
-  /* margin-left: auto;
+  margin-left: auto;
      margin-right auto;
      Is a trick for centering an element horizontally
-     without needing a container. */
+     without needing a container.
   margin-left: auto;
   margin-right: auto;
 }
@@ -78,4 +79,199 @@
   background-color: rgb(25, 135, 84);
   border-radius: 50px;
   width: 50%;
+}
+*/
+
+.tracking-page {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 24px 16px 48px;
+  font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+  color: #1f2937;
+}
+
+.tracking-header h1 {
+  margin: 0 0 4px;
+  font-size: 1.8rem;
+}
+
+.tracking-order-id {
+  margin: 0 0 24px;
+  color: #6b7280;
+}
+
+.tracking-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.tracking-card h2 {
+  margin: 0 0 12px;
+  font-size: 1.1rem;
+}
+
+.tracking-summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.tracking-label {
+  display: block;
+  font-size: 0.8rem;
+  color: #6b7280;
+  margin-bottom: 4px;
+}
+
+.tracking-progress {
+  position: relative;
+  padding-top: 8px;
+}
+
+.tracking-line {
+  position: absolute;
+  top: 24px;
+  left: 10%;
+  right: 10%;
+  height: 4px;
+  background: #e5e7eb;
+  border-radius: 2px;
+}
+
+.tracking-line-fill {
+  height: 100%;
+  background: #16a34a;
+  border-radius: 2px;
+  transition: width 0.4s ease;
+}
+
+.tracking-steps {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.tracking-step {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 8px;
+}
+
+.tracking-dot {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #e5e7eb;
+  color: #6b7280;
+  font-weight: 600;
+  font-size: 0.9rem;
+  border: 3px solid #ffffff;
+}
+
+.tracking-step-label {
+  font-size: 0.8rem;
+  color: #6b7280;
+}
+
+.tracking-step.done .tracking-dot {
+  background: #16a34a;
+  color: #ffffff;
+}
+
+.tracking-step.current .tracking-dot {
+  background: #2563eb;
+  color: #ffffff;
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.2);
+}
+
+.tracking-step.done .tracking-step-label,
+.tracking-step.current .tracking-step-label {
+  color: #1f2937;
+  font-weight: 600;
+}
+
+.tracking-items {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.tracking-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.tracking-item p {
+  margin: 4px 0 0;
+  color: #6b7280;
+  font-size: 0.9rem;
+}
+
+.tracking-item-image {
+  width: 72px;
+  height: 72px;
+  object-fit: contain;
+  border-radius: 8px;
+  background: #f9fafb;
+}
+
+.tracking-address {
+  margin: 0;
+  line-height: 1.6;
+}
+
+.tracking-message {
+  text-align: center;
+  padding: 48px 0;
+  color: #6b7280;
+}
+
+.tracking-error {
+  color: #dc2626;
+}
+
+@media (max-width: 520px) {
+  .tracking-step-label {
+    font-size: 0.7rem;
+  }
+
+  .tracking-dot {
+    width: 28px;
+    height: 28px;
+    font-size: 0.8rem;
+  }
+
+  .tracking-line {
+    top: 22px;
+  }
+}
+
+.tracking-back {
+  display: inline-block;
+  margin-bottom: 16px;
+  color: #2563eb;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.tracking-back:hover {
+  text-decoration: underline;
 }

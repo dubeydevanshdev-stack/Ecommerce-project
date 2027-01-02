@@ -76,7 +76,7 @@ export function OrdersPage({ cart }){
               </div>
 
               <div class="product-actions">
-                <a href="/tracking">
+                <a href={`/tracking/${order.id}`}>
                   <button class="track-package-button button-secondary">
                     Track package
                   </button>
