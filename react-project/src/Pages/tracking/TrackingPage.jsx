@@ -52,7 +52,7 @@ export function TrackingPage(){
 
   import axios from 'axios';
 import { useState, useEffect } from 'react';
-import { useParams, Link } from 'react-router-dom';
+import { useParams, Link } from 'react-router';
 import dayjs from 'dayjs';
 import { Header } from '../../components/Header.jsx';
 import "./trackingPage.css";
