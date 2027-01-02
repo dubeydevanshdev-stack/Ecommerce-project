@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="190" height="40" viewBox="0 0 190 40">
+  <g fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4 8h5l4.5 17h15l4-12H11" />
+  </g>
+  <circle cx="16" cy="32" r="2.8" fill="#ffffff" />
+  <circle cx="27" cy="32" r="2.8" fill="#ffffff" />
+  <text x="46" y="27" font-family="Montserrat, Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff" letter-spacing="0.5">Urban<tspan fill="#bbf7d0">cart</tspan></text>
+</svg>
